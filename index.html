@@ -95,6 +95,14 @@ transform:scale(1.05);
 /* SECCIONES */
 section{
 padding:90px 10%;
+opacity:0;
+transform:translateY(30px);
+transition:0.8s;
+}
+
+section.show{
+opacity:1;
+transform:translateY(0);
 }
 
 h2{
@@ -131,18 +139,6 @@ text-align:center;
 padding:30px;
 }
 
-/* ANIMACION */
-section{
-opacity:0;
-transform:translateY(30px);
-transition:0.8s;
-}
-
-section.show{
-opacity:1;
-transform:translateY(0);
-}
-
 </style>
 
 </head>
@@ -168,7 +164,12 @@ transform:translateY(0);
 
 <h1>YOLI</h1>
 
-<p>Toallas absorbentes ecológicas elaboradas con hoja de maíz (totomoxtle) en Tlaxcala</p>
+<p>Toallas absorbentes elaboradas con hoja de maíz (totomoxtle) en Tlaxcala</p>
+
+<!-- ✨ ESLOGAN NUEVO -->
+<p style="margin-top:15px;font-weight:600;color:#c8e6c9;">
+Poder totomoxtle: la fuerza natural que arranca la grasa.
+</p>
 
 <a href="#contacto" class="btn">Contactar ahora</a>
 
@@ -183,7 +184,7 @@ transform:translateY(0);
 
 <div class="card">
 <h3>Misión</h3>
-<p>Transformar residuos agrícolas en productos ecológicos útiles para restaurantes y negocios en Tlaxcala.</p>
+<p>Transformar residuos agrícolas en toallas absorbentes hechas con hoja de maiz útiles para restaurantes y negocios en Tlaxcala.</p>
 </div>
 
 <div class="card">
@@ -193,7 +194,19 @@ transform:translateY(0);
 
 <div class="card">
 <h3>Historia</h3>
-<p>YOLI nace como un proyecto ecológico que aprovecha la hoja de maíz (totomoxtle) para crear toallas absorbentes.</p>
+<p>YOLI nace como un proyecto universitario que aprovecha la hoja de maíz (totomoxtle).</p>
+</div>
+
+<!-- 🌿 VALORES NUEVOS -->
+<div class="card">
+<h3>Valores</h3>
+<ul style="text-align:left; margin-top:10px;">
+<li>Sustentabilidad</li>
+<li>Innovación</li>
+<li>Responsabilidad ambiental</li>
+<li>Calidad</li>
+<li>Compromiso social</li>
+</ul>
 </div>
 
 </div>
@@ -219,19 +232,19 @@ transform:translateY(0);
 
 <div class="card">
 <h3>Material</h3>
-<p>100% hoja de maíz (totomoxtle) biodegradable.</p>
+<p>100% hoja de maíz biodegradable.</p>
 </div>
 
 <div class="card">
 <h3>Uso en restaurantes</h3>
-<p>Ideal para limpieza, cocina y manejo de alimentos.</p>
+<p>Ideal para limpieza y manejo de alimentos.</p>
 </div>
 
 </div>
 
 </section>
 
-<!-- BENEFICIOS AMBIENTALES -->
+<!-- BENEFICIOS -->
 <section id="beneficios">
 
 <h2>Beneficios ambientales</h2>
@@ -250,7 +263,7 @@ transform:translateY(0);
 
 <div class="card">
 <h3>🌎 Impacto positivo</h3>
-<p>Reduce el uso de productos contaminantes.</p>
+<p>Reduce productos contaminantes.</p>
 </div>
 
 </div>
@@ -294,17 +307,6 @@ transform:translateY(0);
 
 </section>
 
-<!-- COBERTURA -->
-<section>
-
-<h2>Cobertura</h2>
-
-<div class="card">
-<p>Actualmente distribuimos en <strong>Tlaxcala</strong> con planes de expansión futura a otros estados de México.</p>
-</div>
-
-</section>
-
 <!-- CONTACTO -->
 <section id="contacto">
 
@@ -328,7 +330,7 @@ transform:translateY(0);
 
 <footer>
 <strong>YOLI © 2026</strong>
-<p>Hecho en Tlaxcala con innovación ecológica 🌽</p>
+<p>Hecho en Tlaxcala orgullosamente UPTLAX 🌽</p>
 </footer>
 
 <script>
