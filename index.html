@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YOLI | Tlaxcala</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--verde:#2e7d32;
+--verde2:#4caf50;
+--beige:#f5f0e6;
+--texto:#2b2b2b;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:var(--beige);
+color:var(--texto);
+}
+
+/* NAV */
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+background:rgba(46,125,50,0.95);
+color:white;
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:18px;
+font-weight:500;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600");
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:65px;
+}
+
+.hero p{
+font-size:20px;
+max-width:700px;
+margin-top:15px;
+}
+
+.btn{
+margin-top:25px;
+padding:12px 25px;
+background:white;
+color:var(--verde);
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+/* SECCIONES */
+section{
+padding:90px 10%;
+}
+
+h2{
+text-align:center;
+color:var(--verde);
+margin-bottom:40px;
+font-size:34px;
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+/* FOOTER */
+footer{
+background:var(--verde);
+color:white;
+text-align:center;
+padding:30px;
+}
+
+/* ANIMACION */
+section{
+opacity:0;
+transform:translateY(30px);
+transition:0.8s;
+}
+
+section.show{
+opacity:1;
+transform:translateY(0);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<div><strong>YOLI</strong></div>
+<div>
+<a href="#inicio">Inicio</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#producto">Producto</a>
+<a href="#beneficios">Beneficios</a>
+<a href="#precios">Precios</a>
+<a href="#clientes">Clientes</a>
+<a href="#contacto">Contacto</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+
+<h1>YOLI</h1>
+
+<p>Toallas absorbentes ecológicas elaboradas con hoja de maíz (totomoxtle) en Tlaxcala</p>
+
+<a href="#contacto" class="btn">Contactar ahora</a>
+
+</section>
+
+<!-- SOBRE NOSOTROS -->
+<section id="nosotros">
+
+<h2>Sobre nosotros</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Misión</h3>
+<p>Transformar residuos agrícolas en productos ecológicos útiles para restaurantes y negocios en Tlaxcala.</p>
+</div>
+
+<div class="card">
+<h3>Visión</h3>
+<p>Ser una empresa líder en Tlaxcala en productos biodegradables y sostenibles.</p>
+</div>
+
+<div class="card">
+<h3>Historia</h3>
+<p>YOLI nace como un proyecto ecológico que aprovecha la hoja de maíz (totomoxtle) para crear toallas absorbentes.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PRODUCTO -->
+<section id="producto">
+
+<h2>Producto</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Toallas YOLI</h3>
+<p>Producto absorbente elaborado con totomoxtle (hoja de maíz).</p>
+</div>
+
+<div class="card">
+<h3>Beneficios</h3>
+<p>Alta absorción, ecológico, económico y sostenible.</p>
+</div>
+
+<div class="card">
+<h3>Material</h3>
+<p>100% hoja de maíz (totomoxtle) biodegradable.</p>
+</div>
+
+<div class="card">
+<h3>Uso en restaurantes</h3>
+<p>Ideal para limpieza, cocina y manejo de alimentos.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- BENEFICIOS AMBIENTALES -->
+<section id="beneficios">
+
+<h2>Beneficios ambientales</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>♻ Reducción de residuos</h3>
+<p>Aprovecha desechos agrícolas del maíz.</p>
+</div>
+
+<div class="card">
+<h3>🌿 Biodegradable</h3>
+<p>No contamina el medio ambiente.</p>
+</div>
+
+<div class="card">
+<h3>🌎 Impacto positivo</h3>
+<p>Reduce el uso de productos contaminantes.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PRECIOS -->
+<section id="precios">
+
+<h2>Precios</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>$30 MXN</h3>
+<p>Por paquete</p>
+</div>
+
+<div class="card">
+<h3>15 toallas</h3>
+<p>Cada paquete incluye 15 unidades</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CLIENTES -->
+<section id="clientes">
+
+<h2>Clientes ideales</h2>
+
+<div class="grid">
+
+<div class="card">Restaurantes</div>
+<div class="card">Fondas</div>
+<div class="card">Negocios de comida</div>
+<div class="card">Cocinas económicas</div>
+
+</div>
+
+</section>
+
+<!-- COBERTURA -->
+<section>
+
+<h2>Cobertura</h2>
+
+<div class="card">
+<p>Actualmente distribuimos en <strong>Tlaxcala</strong> con planes de expansión futura a otros estados de México.</p>
+</div>
+
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Facebook</h3>
+<p>YOLI Oficial</p>
+</div>
+
+<div class="card">
+<h3>Instagram</h3>
+<p>@YOLI</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<strong>YOLI © 2026</strong>
+<p>Hecho en Tlaxcala con innovación ecológica 🌽</p>
+</footer>
+
+<script>
+// animación scroll
+const sections=document.querySelectorAll("section");
+
+window.addEventListener("scroll",()=>{
+sections.forEach(sec=>{
+const top=sec.getBoundingClientRect().top;
+if(top<500){
+sec.classList.add("show");
+}
+});
+});
+</script>
+
+</body>
+</html>
